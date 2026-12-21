@@ -124,4 +124,4 @@ Recebe o identificador do empréstimo e realiza as operações de devolução:
 
 ## 👨‍💻 Autor
 
-Desenvolvido por [Hannover22](https://github.com/Hannover22
+Desenvolvido por [Hannover22](https://github.com/Hannover22)
