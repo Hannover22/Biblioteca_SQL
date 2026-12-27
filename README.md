@@ -31,7 +31,7 @@ O banco de dados `BIBLIOTECA_5BY5_GABRIELCARAMORI` possui seis tabelas principai
 
 ### Relacionamentos
 
-- Um usuário pode possuir vários telefones.
+- Um usuário pode possuir vários telefones diferentes.
 - Um autor pode estar relacionado a vários livros.
 - Um livro pode estar relacionado a vários autores.
 - Um usuário pode possuir registros de empréstimos.
